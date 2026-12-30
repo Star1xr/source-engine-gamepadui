@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived fork.** Active development of this fork has ended. The repository is preserved for reference. No further releases, support, or updates are currently planned for this fork. References to upstream work are historical, not commitments by this repository.
+
 # Source Engine
 [![GitHub Actions Status](https://github.com/nillerusr/source-engine/actions/workflows/build.yml/badge.svg)](https://github.com/nillerusr/source-engine/actions/workflows/build.yml) [![GitHub Actions Status](https://github.com/nillerusr/source-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/nillerusr/source-engine/actions/workflows/tests.yml)
  Discord: [![Discord Server](https://img.shields.io/discord/672055862608658432.svg)](https://discord.gg/hZRB7WMgGw)
@@ -30,7 +33,7 @@ This project is using waf buildsystem. If you have waf-related questions look ht
 - Fixed many bugs
 - Serverbrowser works without steam
 
-# Current tasks
+# Historical upstream tasks
 - Rewrite materialsystem for OpenGL render
 - dxvk-native support
 - Elbrus port
